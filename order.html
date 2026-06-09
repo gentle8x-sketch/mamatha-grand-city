@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Online | MAMATHA GRAND CITY</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="logo"><span>MAMATHA GRAND CITY</span></a>
+  <button id="menuBtn" class="menu-btn">☰</button>
+  <nav id="navMenu"><a href="index.html">Home</a><a href="about.html">About Us</a></nav>
+</header>
+
+<section class="page-hero">
+  <p class="top-label">ONLINE ORDER</p>
+  <h1>Select food size before adding to cart.</h1>
+  <p>Taste our food, crafted with love and served with care.</p>
+</section>
+
+<main class="order-layout">
+  <section>
+    <div class="tabs">
+      <button class="tab active" data-cat="all">All</button>
+      <button class="tab" data-cat="Biriyani">Biriyani</button>
+      <button class="tab" data-cat="Mandi">Mandi</button>
+      <button class="tab" data-cat="Grill">Grill</button>
+      <button class="tab" data-cat="Drinks">Drinks</button>
+    </div>
+    <div id="menuGrid" class="menu-grid"></div>
+  </section>
+
+  <aside class="cart" id="cartBox">
+    <button id="closeCartBtn" class="close-cart" type="button">×</button>
+    <h2>Your Cart</h2>
+    <div id="cartItems" class="cart-items"><p class="empty">Cart is empty.</p></div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <textarea id="customerNote" placeholder="Address / table number / special note"></textarea>
+    <button id="whatsappBtn" class="btn primary full">Order Through WhatsApp</button>
+  </aside>
+</main>
+
+<button id="mobileCartBtn" class="floating-cart" type="button" aria-label="Open cart">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M7 18C5.9 18 5 18.9 5 20S5.9 22 7 22 9 21.1 9 20 8.1 18 7 18ZM17 18C15.9 18 15 18.9 15 20S15.9 22 17 22 19 21.1 19 20 18.1 18 17 18ZM7.2 14H16.6C17.3 14 18 13.6 18.3 13L21.9 6.5C22.3 5.8 21.8 5 21 5H5.2L4.3 3H1V5H3L6.6 12.6L5.2 15C4.5 16.4 5.5 18 7 18H19V16H7L8.1 14Z" fill="white"/>
+  </svg>
+  <span id="mobileCartCount">0</span>
+</button>
+
+<div id="cartOverlay" class="cart-overlay"></div>
+
+<footer><p>© 2026 <b>MAMATHA GRAND CITY</b>. All Rights Reserved.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
